@@ -5,6 +5,7 @@ repos:
     rev: v6.0.0
     hooks:
     -   id: check-executables-have-shebangs
+    -   id: check-shebang-scripts-are-executable
         # Check for invalid files
     -   id: check-toml
         # Check Python files
