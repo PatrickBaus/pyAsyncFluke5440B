@@ -2,7 +2,7 @@
 # See https://pre-commit.com/hooks.html for more hooks
 repos:
 -   repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v6.0.0
+    rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c  # frozen: v6.0.0
     hooks:
     -   id: check-executables-have-shebangs
     -   id: check-shebang-scripts-are-executable
@@ -16,16 +16,16 @@ repos:
     -   id: trailing-whitespace
         args: [ --markdown-linebreak-ext=md ]
 -   repo: https://github.com/psf/black
-    rev: 26.10.1
+    rev: 258e7dbf348bc23cb70b8cdf693481c04634ebcc  # frozen: 26.10.1
     hooks:
     -   id: black
 -   repo: https://github.com/asottile/blacken-docs
-    rev: 1.21.0
+    rev: a4325452c78e8296e792485f8d447ead5d9f8f09  # frozen: 1.21.0
     hooks:
     -   id: blacken-docs
         args: [ --line-length=120 ]
 -   repo: https://github.com/PyCQA/isort
-    rev: 9.0.2
+    rev: 9f905615631c545f5aea2516508109350d1d2f7d  # frozen: 9.0.2
     hooks:
     -   id: isort
 -   repo: local
@@ -37,7 +37,7 @@ repos:
         types: [ python ]
         require_serial: true
 -   repo: https://github.com/pre-commit/mirrors-mypy
-    rev: 'v2.4.1'
+    rev: ad26ebfa797fcb9b8f83275937c1c1d6e126719c  # frozen: v2.4.1
     hooks:
     -   id: mypy
         # Strict mode checks the calls to the GPIB adapters and the tests, so mypy needs their type hints
