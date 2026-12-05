@@ -39,7 +39,7 @@ jobs:
       - name: Install dependencies for testing
         run: |
           python3 -m pip install --upgrade pip
-          python3 -m pip install .[test]
+          python3 -m pip install ".[test]"
       - name: Test with pytest
         run: |
           python3 -m pytest --verbose
@@ -64,7 +64,7 @@ jobs:
       - name: Install the build dependencies
         run: |
           python3 -m pip install --upgrade pip
-          python3 -m pip install .[build]
+          python3 -m pip install ".[build]"
       - name: Build and check the distribution
         run: |
           python3 -m build
