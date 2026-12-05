@@ -37,7 +37,7 @@ jobs:
       - name: Install dependencies for linting
         run: |
           python3 -m pip install --upgrade pip
-          python3 -m pip install .[lint]
+          python3 -m pip install ".[lint]"
       - name: Run pylint
         run: |
           pylint --reports n fluke5440b_async examples tests
