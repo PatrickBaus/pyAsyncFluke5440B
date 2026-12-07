@@ -77,3 +77,35 @@ jobs:
           path: dist/
           if-no-files-found: error
           retention-days: 7
+
+  # The one status check to require in the rulesets. It summarises the jobs it needs, so the rulesets do not have to
+  # list the legs of the matrix ("Run tests (Python 3.12)", ...) and do not change with the Python versions.
+  # A new job that must pass before a merge only has to be added to `needs`.
+  ci-passed:
+    name: CI passed
+    needs:
+      - tests
+      - build
+    # Always run: a skipped job satisfies a required status check, so a failed job above must not skip this one.
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Only reads the results of the other jobs.
+    permissions: {}
+
+    steps:
+      - name: Check the results of the required jobs
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          set -euo pipefail
+
+          jq -r 'to_entries[] | "\(.key): \(.value.result)"' <<< "${NEEDS}"
+
+          # A job that failed, was cancelled or was skipped, because a job it needs failed, fails the check.
+          if jq -e 'all(.[]; .result == "success")' <<< "${NEEDS}" > /dev/null; then
+            echo "All required jobs passed."
+          else
+            echo "::error::Not all required jobs passed, see the results above."
+            exit 1
+          fi
