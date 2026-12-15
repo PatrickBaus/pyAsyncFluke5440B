@@ -5,11 +5,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Readme &#8212; fluke5440b_async v2.1.1.dev10 documentation</title>
+    <title>Readme &#8212; fluke5440b_async v2.1.1.dev11 documentation</title>
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="_static/nature.css?v=279e0f84" />
     <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=3bc2df39" />
-    <script src="_static/documentation_options.js?v=715cc3a5"></script>
+    <script src="_static/documentation_options.js?v=d52447bc"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <link rel="index" title="Index" href="genindex.html" />
@@ -32,7 +32,7 @@
         <li class="right" >
           <a href="index.html" title="Home"
              accesskey="P">previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">fluke5440b_async v2.1.1.dev10 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">fluke5440b_async v2.1.1.dev11 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Readme</a></li> 
       </ul>
     </div>  
@@ -63,6 +63,21 @@
 <li><p>Setting and retrieving DUUT tolerances and errors. I believe this is best done in software on the host computer and not done internally in the calibrator. If you really need that feature, open a ticket.</p></li>
 </ul>
 </div></blockquote>
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+<section id="contents">
+<h3>Contents<a class="headerlink" href="#contents" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><a class="reference internal" href="#supported-gpib-hardware"><span class="xref myst">Supported GPIB Hardware</span></a></p></li>
+<li><p><a class="reference internal" href="#documentation"><span class="xref myst">Documentation</span></a></p></li>
+<li><p><a class="reference internal" href="#setup"><span class="xref myst">Setup</span></a></p></li>
+<li><p><a class="reference internal" href="#usage"><span class="xref myst">Usage</span></a></p></li>
+<li><p><a class="reference internal" href="#versioning"><span class="xref myst">Versioning</span></a></p></li>
+<li><p><a class="reference internal" href="#authors"><span class="xref myst">Authors</span></a></p></li>
+<li><p><a class="reference internal" href="#license"><span class="xref myst">License</span></a></p></li>
+</ul>
+<!-- END doctoc -->
+</section>
 <section id="supported-gpib-hardware">
 <h3>Supported GPIB Hardware<a class="headerlink" href="#supported-gpib-hardware" title="Link to this heading">¶</a></h3>
 <table class="docutils align-default">
@@ -95,9 +110,8 @@
 <a class="reference external" href="https://numpydoc.readthedocs.io/en/latest/format.html">Numpydoc</a> style for documentation and
 <a class="reference external" href="https://www.sphinx-doc.org/en/master/index.html">Sphinx</a> for compiling it.</p>
 </section>
-</section>
 <section id="setup">
-<h2>Setup<a class="headerlink" href="#setup" title="Link to this heading">¶</a></h2>
+<h3>Setup<a class="headerlink" href="#setup" title="Link to this heading">¶</a></h3>
 <p>To install the library in a virtual environment (always use venvs with every project):</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>env<span class="w">  </span><span class="c1"># virtual environment, optional</span>
 <span class="nb">source</span><span class="w"> </span>env/bin/activate<span class="w">  </span><span class="c1"># only if the virtual environment is used</span>
@@ -111,7 +125,7 @@ pip<span class="w"> </span>install<span class="w"> </span>fluke5440b-async
 </div>
 </section>
 <section id="usage">
-<h2>Usage<a class="headerlink" href="#usage" title="Link to this heading">¶</a></h2>
+<h3>Usage<a class="headerlink" href="#usage" title="Link to this heading">¶</a></h3>
 <blockquote>
 <div><p>:warning: The calibrator does not like excessive serial polling. So, when using the Prologix adapter, one might see warnings like this:
 <em>Got error during waiting: ErrorCode.GPIB_HANDSHAKE_ERROR. If you are using a Prologix adapter, this can be safely ignored at this point.</em>
@@ -155,6 +169,7 @@ context manager syntax, or invoke the calls manually:</p>
 </pre></div>
 </div>
 <p>See <a href="#id3"><span class="problematic" id="id4">examples/</span></a> for more working examples.</p>
+</section>
 <section id="versioning">
 <h3>Versioning<a class="headerlink" href="#versioning" title="Link to this heading">¶</a></h3>
 <p>I use <a class="reference external" href="http://semver.org/">SemVer</a> for versioning. For the versions available, see the <a href="#id5"><span class="problematic" id="id6">tags on this repository</span></a>.</p>
@@ -184,12 +199,11 @@ context manager syntax, or invoke the calls manually:</p>
     <ul>
 <li><a class="reference internal" href="#">Readme</a><ul>
 <li><a class="reference internal" href="#fluke5440b-async">fluke5440b-async</a><ul>
+<li><a class="reference internal" href="#contents">Contents</a></li>
 <li><a class="reference internal" href="#supported-gpib-hardware">Supported GPIB Hardware</a></li>
 <li><a class="reference internal" href="#documentation">Documentation</a></li>
-</ul>
-</li>
 <li><a class="reference internal" href="#setup">Setup</a></li>
-<li><a class="reference internal" href="#usage">Usage</a><ul>
+<li><a class="reference internal" href="#usage">Usage</a></li>
 <li><a class="reference internal" href="#versioning">Versioning</a></li>
 <li><a class="reference internal" href="#authors">Authors</a></li>
 <li><a class="reference internal" href="#license">License</a></li>
@@ -246,7 +260,7 @@ context manager syntax, or invoke the calls manually:</p>
         <li class="right" >
           <a href="index.html" title="Home"
              >previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">fluke5440b_async v2.1.1.dev10 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">fluke5440b_async v2.1.1.dev11 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Readme</a></li> 
       </ul>
     </div>
