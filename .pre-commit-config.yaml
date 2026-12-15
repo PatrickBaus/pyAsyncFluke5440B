@@ -28,6 +28,12 @@ repos:
     rev: 9f905615631c545f5aea2516508109350d1d2f7d  # frozen: 9.0.2
     hooks:
     -   id: isort
+-   repo: https://github.com/thlorenz/doctoc
+    rev: 59dcae910a6ad4bbe8711275b854e3cd5c30f08b  # frozen: v2.5.0
+    hooks:
+        # Keeps the table of contents between the doctoc markers of the Markdown files up to date
+    -   id: doctoc
+        args: [ --github, --update-only ]
 -   repo: https://github.com/rhysd/actionlint
     rev: 914e7df21a07ef503a81201c76d2b11c789d3fca  # frozen: v1.7.12
     hooks:

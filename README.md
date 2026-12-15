@@ -15,6 +15,19 @@ The library is fully type-hinted.
 > - External calibration: I do not have the means to test this. If you want to help, open a ticket and we can get this done.
 > - Setting and retrieving DUUT tolerances and errors. I believe this is best done in software on the host computer and not done internally in the calibrator. If you really need that feature, open a ticket.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+  - [Supported GPIB Hardware](#supported-gpib-hardware)
+  - [Documentation](#documentation)
+- [Setup](#setup)
+- [Usage](#usage)
+  - [Versioning](#versioning)
+  - [Authors](#authors)
+  - [License](#license)
+
+<!-- END doctoc -->
+
 ## Supported GPIB Hardware
 | Device                                                                              |Supported|Tested|Comments|
 |-------------------------------------------------------------------------------------|--|--|--|
