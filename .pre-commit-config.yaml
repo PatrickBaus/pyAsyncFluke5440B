@@ -33,7 +33,7 @@ repos:
     hooks:
         # Keeps the table of contents between the doctoc markers of the Markdown files up to date
     -   id: doctoc
-        args: [ --github, --update-only ]
+        args: [ --github, --update-only, "--title=\n## Contents", --maxlevel=2 ]
 -   repo: https://github.com/rhysd/actionlint
     rev: 914e7df21a07ef503a81201c76d2b11c789d3fca  # frozen: v1.7.12
     hooks:

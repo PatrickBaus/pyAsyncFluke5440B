@@ -18,13 +18,15 @@ The library is fully type-hinted.
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-  - [Supported GPIB Hardware](#supported-gpib-hardware)
-  - [Documentation](#documentation)
+## Contents
+
+- [Supported GPIB Hardware](#supported-gpib-hardware)
+- [Documentation](#documentation)
 - [Setup](#setup)
 - [Usage](#usage)
-  - [Versioning](#versioning)
-  - [Authors](#authors)
-  - [License](#license)
+- [Versioning](#versioning)
+- [Authors](#authors)
+- [License](#license)
 
 <!-- END doctoc -->
 
@@ -42,7 +44,7 @@ The full documentation can be found on GitHub Pages:
 [Numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html) style for documentation and
 [Sphinx](https://www.sphinx-doc.org/en/master/index.html) for compiling it.
 
-# Setup
+## Setup
 To install the library in a virtual environment (always use venvs with every project):
 ```bash
 python3 -m venv env  # virtual environment, optional
@@ -56,7 +58,7 @@ pip install prologix-gpib-async    # or alternatively
 # pip install async-gpib
 ```
 
-# Usage
+## Usage
 > :warning: The calibrator does not like excessive serial polling. So, when using the Prologix adapter, one might see warnings like this:
 > *Got error during waiting: ErrorCode.GPIB_HANDSHAKE_ERROR. If you are using a Prologix adapter, this can be safely ignored at this point.*
 > These are harmless and can be ignored.
